@@ -1,6 +1,5 @@
 import time
 
-# Base de datos y funciones de tus compañeros
 preguntas = [
     {
         "enunciado": "¿Cuál es la capital de Francia?",
@@ -23,7 +22,6 @@ def ejecutar_quiz():
     tiempo_inicio = time.time()           # Story #7: Registro de inicio de tiempo
     # ==========================================
 
-    # Estructura principal creada por tus compañeros (#2, #3 y #4)
     for i, p in enumerate(preguntas, 1):
         print(f"\nPregunta {i}: {p['enunciado']}")
         
@@ -70,7 +68,6 @@ def ejecutar_quiz():
         print("Estado final: REPROBADO ❌")
     # ==========================================
 
-    # Función de reinicio de tu compañero (#9)
     menu_reinicios()
 
 def menu_reinicios():
