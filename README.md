@@ -2,12 +2,8 @@
 Descripción:
 Será una aplicación donde el usuario podrá responder una serie de preguntas de opción múltiple para poner a prueba sus conocimientos
 
-# Justificación
-El proyecto Quiz-App se desarrolla con el propósito de crear una aplicación sencilla e interactiva que permita a los usuarios poner a prueba sus conocimientos mediante preguntas de opción múltiple. Se eligió este proyecto porque permite aplicar conocimientos de programación, manejo de interfaces gráficas y lógica de programación.
-
-Además, el proyecto permite trabajar de manera organizada mediante User Stories e Issues en GitHub, facilitando la división de tareas entre los integrantes del equipo. La aplicación también permite implementar diferentes funcionalidades, como el registro de respuestas correctas, el tiempo empleado y el resultado final.
-
-Por medio de este proyecto se busca desarrollar una aplicación funcional y fácil de utilizar, mientras se fortalecen las habilidades de programación y de trabajo colaborativo.
+# Justificación del Proyecto
+El desarrollo de esta aplicación surge de la necesidad de crear un sistema ágil e intuitivo de autoevaluación académica mediante una interfaz gráfica accesible. Se eligió la metodología *Kanban* debido a la naturaleza colaborativa del equipo, permitiendo estructurar el proyecto en tareas independientes (Issues) que podían desarrollarse de manera incremental sin generar cuellos de botella durante la transición de lógica de consola a GUI.
 
 # User stories:
 
@@ -31,30 +27,40 @@ Por medio de este proyecto se busca desarrollar una aplicación funcional y fác
 # Metodología:
 Enfoque Ágil (Kanban) — Se eligió por ser un proyecto con entregas incrementales, alcance ajustable y adaptable al trabajo distribuido del equipo en pocas sesiones
 
-* Organización de tareas:
-Las funcionalidades del proyecto se dividieron en 8 User Stories, las cuales fueron registradas como Issues en GitHub. Cada historia representa una función que debe cumplir la aplicación.
-* Desarrollo incremental:
-Cada integrante puede trabajar en las tareas asignadas y posteriormente integrar sus cambios al proyecto. De esta manera, la aplicación se desarrolla poco a poco hasta completar todas las funcionalidades.
-* Seguimiento del progreso:
-GitHub permite revisar las tareas pendientes, las que se encuentran en desarrollo y las que ya fueron terminadas. Esto facilita conocer el avance del proyecto y detectar las actividades que todavía necesitan trabajo.
+* Gestión Visual de Tareas:
+Implementación de un tablero visual dividido en columnas (To Do, In Progress, Done) para monitorear el flujo de trabajo en tiempo real y evitar la sobrecarga de actividades paralelas.
+* Desarrollo Guiado por Historias de Usuario:
+Cada funcionalidad de la aplicación fue vinculada directamente a un Issue específico dentro del repositorio, asegurando el cumplimiento directo de los criterios de aceptación.
+* Entregas Incrementales y Trazabilidad:
+El código evolucionó progresivamente desde un prototipo en consola hasta una arquitectura modular en tkinter, respaldado por el historial de
+commits asociados a sus respectivos colaboradores y tareas.
 
-# Integrantes: 
+## Arquitectura del Proyecto
 
-Ana Fernanda Loera Mendoza - 7ernandit-collab
-Kenia Guadalupe Hernández Torres - aakkadn-beep
-Yahir Uriel Leija Medina - yahiruriel123
+```text
+ Quiz-App/
+ ├── docs/
+ │   └── Diagra_Flujo_QuizApp.drawio.png   # Diagrama de flujo del sistema
+ ├── quiz.py                               # Código fuente ejecutable de la interfaz gráfica (Tkinter)
+ ├── README.md                             # Documentación principal del repositorio
+ └── RETROSPECTIVA.md                      # Análisis del trabajo en equipo y lecciones aprendidas
+```
 
-# Arquitectura del proyecto
-Componentes principales:
+# Instrucciones de Ejecución
+## 1. Clonar el repositorio
+git clone <URL_DE_TU_REPOSITORIO>
 
-1. Banco de preguntas
-Contiene las preguntas, las cuatro opciones disponibles y la respuesta correcta. Esta información se almacena en una estructura de datos dentro del programa.
+## 2. Entrar a la carpeta del proyecto
+cd Quiz-App
 
-2. Lógica del cuestionario
-Se encarga de controlar el funcionamiento del cuestionario, incluyendo el cambio entre preguntas, la selección de respuestas, el conteo de respuestas correctas y el cálculo del resultado final.
+## 3. Ejecutar la aplicación
+python quiz.py
 
-3. Interfaz gráfica (GUI)
-Se desarrolla utilizando Tkinter. Permite mostrar las preguntas, seleccionar respuestas mediante botones, iniciar y reiniciar el cuestionario y visualizar los resultados.
+<img width="557" height="887" alt="Diagra_Flujo_QuizApp drawio" src="https://github.com/user-attachments/assets/0449b0b4-33aa-4f02-849b-7a67f2183032" />
 
-4. Cronómetro y resultados
-El programa utiliza la biblioteca time para calcular cuánto tiempo tarda el usuario en completar el cuestionario. Al finalizar, se muestran las respuestas correctas, incorrectas, el tiempo empleado y si el usuario aprobó o reprobó.
+## Integrantes:
+Ana Fenanda Loera Mendoza - 7ernandit-collab
+
+Kenia Guadalupe Hernándes Torres - aakkadn-beep
+
+Yahir Uriel Medina - yahiruriel123
