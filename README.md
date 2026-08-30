@@ -2,6 +2,13 @@
 Descripción:
 Será una aplicación donde el usuario podrá responder una serie de preguntas de opción múltiple para poner a prueba sus conocimientos
 
+# Justificación
+El proyecto Quiz-App se desarrolla con el propósito de crear una aplicación sencilla e interactiva que permita a los usuarios poner a prueba sus conocimientos mediante preguntas de opción múltiple. Se eligió este proyecto porque permite aplicar conocimientos de programación, manejo de interfaces gráficas y lógica de programación.
+
+Además, el proyecto permite trabajar de manera organizada mediante User Stories e Issues en GitHub, facilitando la división de tareas entre los integrantes del equipo. La aplicación también permite implementar diferentes funcionalidades, como el registro de respuestas correctas, el tiempo empleado y el resultado final.
+
+Por medio de este proyecto se busca desarrollar una aplicación funcional y fácil de utilizar, mientras se fortalecen las habilidades de programación y de trabajo colaborativo.
+
 # User stories:
 
 * Como usuario, quiero iniciar el cuestionario mediante un botón para comenzar a responder las preguntas.
@@ -23,6 +30,13 @@ Será una aplicación donde el usuario podrá responder una serie de preguntas d
 
 # Metodología:
 Enfoque Ágil (Kanban) — Se eligió por ser un proyecto con entregas incrementales, alcance ajustable y adaptable al trabajo distribuido del equipo en pocas sesiones
+
+* Organización de tareas:
+Las funcionalidades del proyecto se dividieron en 8 User Stories, las cuales fueron registradas como Issues en GitHub. Cada historia representa una función que debe cumplir la aplicación.
+* Desarrollo incremental:
+Cada integrante puede trabajar en las tareas asignadas y posteriormente integrar sus cambios al proyecto. De esta manera, la aplicación se desarrolla poco a poco hasta completar todas las funcionalidades.
+* Seguimiento del progreso:
+GitHub permite revisar las tareas pendientes, las que se encuentran en desarrollo y las que ya fueron terminadas. Esto facilita conocer el avance del proyecto y detectar las actividades que todavía necesitan trabajo.
 
 # Integrantes: 
 
