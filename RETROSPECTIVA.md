@@ -2,8 +2,12 @@
 
 **Metodología:** Kanban  
 **Integrantes del Equipo:**
-* Estudiante 1 (Control: 24660123)
-* Estudiante 2 (Compañero de equipo)
+
+* Ana Fernanda Loera Mendoza - 7ernandit-collab
+
+* Kenia Guadalupe Hernández Torres - aakkadn-beep
+
+* Yahir Uriel Leija Medina - yahiruriel123
 
 ## 1. ¿Qué funcionó bien?
 * Logramos estructurar adecuadamente las User Stories e Issues en GitHub como nuestra herramienta CASE.
