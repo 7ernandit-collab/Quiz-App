@@ -1,3 +1,4 @@
+import time
 # Lista de preguntas para el proyecto (Backlog de datos)
 preguntas = [
     {
@@ -41,7 +42,13 @@ def ejecutar_quiz():
             
     print(f"\n¡Cuestionario terminado! Tu puntaje final es: {score}/{len(preguntas)}")
 
+def pantalla_bienvenida():
+    print("==================================")
+    print("=== BIENVENIDO A QUIZ-APP ===")
+    print("==================================")
+    input("Presiona ENTER para presionar el botón 'Comenzar' e iniciar...")
+    ejecutar_quiz()
+    
 # Iniciar la aplicación
 if __name__ == "__main__":
-    print("=== BIENVENIDO A LA APLICACIÓN DE PREGUNTAS ===")
-    ejecutar_quiz()
+    pantalla_bienvenida()
