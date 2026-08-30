@@ -1,6 +1,6 @@
 import time
-# Lista de preguntas para el proyecto (Backlog de datos)
-# Satisface: Visualizar una pregunta con cuatro posibles respuestas
+
+# Base de datos y funciones de tus compañeros
 preguntas = [
     {
         "enunciado": "¿Cuál es la capital de Francia?",
@@ -15,33 +15,62 @@ preguntas = [
 ]
 
 def ejecutar_quiz():
-    score = 0
-    
-    # Recorremos cada pregunta en el sistema
+    # ==========================================
+    # INICIO DE TUS HISTORIAS DE USUARIO (#5 y #7)
+    # ==========================================
+    score = 0                             # Story #5: Variable para contar aciertos
+    total_preguntas = len(preguntas)
+    tiempo_inicio = time.time()           # Story #7: Registro de inicio de tiempo
+    # ==========================================
+
+    # Estructura principal creada por tus compañeros (#2, #3 y #4)
     for i, p in enumerate(preguntas, 1):
         print(f"\nPregunta {i}: {p['enunciado']}")
         
-        # 1. Se muestran las opciones de forma clara
         for opcion in p["opciones"]:
             print(opcion)
             
-        # Validar que el usuario seleccione una respuesta para poder continuar
         while True:
             seleccion = input("Tu respuesta (A, B, C o D): ").strip().upper()
-            
-            # Comprobar que sea una opción válida (No dejar avanzar vacío)
             if seleccion in ["A", "B", "C", "D"]:
                 break
             print("❌ Selección inválida. Por favor, elige una opción de la lista.")
             
-        # 2. El sistema registra la respuesta seleccionada y evalúa
+        # Evaluar respuesta e incrementar tu contador (Story #5)
         if seleccion == p["correcta"]:
             print("✨ ¡Correcto!")
             score += 1
         else:
             print(f"💥 Incorrecto. La respuesta correcta era la {p['correcta']}.")
-            
-    print(f"\n¡Cuestionario terminado! Tu puntaje final es: {score}/{len(preguntas)}")
+
+    # ==========================================
+    # FINAL DE TUS HISTORIAS DE USUARIO (#5, #7 y #8)
+    # ==========================================
+    # Story #7: Cálculo del tiempo total
+    tiempo_fin = time.time()
+    tiempo_total = int(tiempo_fin - tiempo_inicio)
+    minutos = tiempo_total // 60
+    segundos = tiempo_total % 60
+
+    print("\n==================================")
+    print("      RESULTADOS FINALES          ")
+    print("==================================")
+    
+    # Story #5: Despliegue de respuestas correctas
+    print(f"Respuestas correctas: {score} / {total_preguntas}")
+    
+    # Story #7: Despliegue de tiempo transcurrido
+    print(f"Tiempo total empleado: {minutos:02d}:{segundos:02d}")
+    
+    # Story #8: Lógica de aprobación (Mínimo 60% para aprobar)
+    porcentaje = (score / total_preguntas) * 100
+    if porcentaje >= 60:
+        print("Estado final: ¡APROBADO! 🎉")
+    else:
+        print("Estado final: REPROBADO ❌")
+    # ==========================================
+
+    # Función de reinicio de tu compañero (#9)
     menu_reinicios()
 
 def menu_reinicios():
@@ -49,17 +78,16 @@ def menu_reinicios():
     opcion = input("¿Deseas reiniciar el cuestionario? (S/N): ").strip().upper()
     if opcion == "S":
         print("\nReiniciando cuestionario...\n")
-        ejecutar_quiz()  # Inicia un nuevo intento desde la pregunta 1 con puntaje en 0
+        ejecutar_quiz()
     else:
         print("¡Gracias por participar!")
-        
+
 def pantalla_bienvenida():
     print("==================================")
     print("=== BIENVENIDO A QUIZ-APP ===")
     print("==================================")
-    input("Presiona ENTER para presionar el botón 'Comenzar' e iniciar...")
+    input("Presiona ENTER para comenzar el cuestionario...")
     ejecutar_quiz()
-    
-# Iniciar la aplicación
+
 if __name__ == "__main__":
     pantalla_bienvenida()
