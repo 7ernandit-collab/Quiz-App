@@ -41,7 +41,20 @@ GitHub permite revisar las tareas pendientes, las que se encuentran en desarroll
 # Integrantes: 
 
 Ana Fernanda Loera Mendoza - 7ernandit-collab
-
 Kenia Guadalupe Hernández Torres - aakkadn-beep
-
 Yahir Uriel Leija Medina - yahiruriel123
+
+# Arquitectura del proyecto
+Componentes principales:
+
+1. Banco de preguntas
+Contiene las preguntas, las cuatro opciones disponibles y la respuesta correcta. Esta información se almacena en una estructura de datos dentro del programa.
+
+2. Lógica del cuestionario
+Se encarga de controlar el funcionamiento del cuestionario, incluyendo el cambio entre preguntas, la selección de respuestas, el conteo de respuestas correctas y el cálculo del resultado final.
+
+3. Interfaz gráfica (GUI)
+Se desarrolla utilizando Tkinter. Permite mostrar las preguntas, seleccionar respuestas mediante botones, iniciar y reiniciar el cuestionario y visualizar los resultados.
+
+4. Cronómetro y resultados
+El programa utiliza la biblioteca time para calcular cuánto tiempo tarda el usuario en completar el cuestionario. Al finalizar, se muestran las respuestas correctas, incorrectas, el tiempo empleado y si el usuario aprobó o reprobó.
