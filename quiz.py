@@ -1,5 +1,6 @@
 import time
 # Lista de preguntas para el proyecto (Backlog de datos)
+# Satisface: Visualizar una pregunta con cuatro posibles respuestas
 preguntas = [
     {
         "enunciado": "¿Cuál es la capital de Francia?",
@@ -24,7 +25,7 @@ def ejecutar_quiz():
         for opcion in p["opciones"]:
             print(opcion)
             
-        # CRITERIO: Validar que el usuario seleccione una respuesta para poder continuar
+        # Validar que el usuario seleccione una respuesta para poder continuar
         while True:
             seleccion = input("Tu respuesta (A, B, C o D): ").strip().upper()
             
@@ -41,7 +42,17 @@ def ejecutar_quiz():
             print(f"💥 Incorrecto. La respuesta correcta era la {p['correcta']}.")
             
     print(f"\n¡Cuestionario terminado! Tu puntaje final es: {score}/{len(preguntas)}")
+    menu_reinicios()
 
+def menu_reinicios():
+    print("\n----------------------------------")
+    opcion = input("¿Deseas reiniciar el cuestionario? (S/N): ").strip().upper()
+    if opcion == "S":
+        print("\nReiniciando cuestionario...\n")
+        ejecutar_quiz()  # Inicia un nuevo intento desde la pregunta 1 con puntaje en 0
+    else:
+        print("¡Gracias por participar!")
+        
 def pantalla_bienvenida():
     print("==================================")
     print("=== BIENVENIDO A QUIZ-APP ===")
