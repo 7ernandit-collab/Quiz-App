@@ -18,6 +18,9 @@ Será una aplicación donde el usuario podrá responder una serie de preguntas d
 
 * Como usuario, quiero recibir un mensaje indicando si aprobé o reprobé para conocer el resultado final.
 
+* Como usuario, quiero poder reiniciar el cuestionario para volver a responder las preguntas
+
+
 # Metodología:
 Enfoque Ágil (Kanban) — Se eligió por ser un proyecto con entregas incrementales, alcance ajustable y adaptable al trabajo distribuido del equipo en pocas sesiones
 
